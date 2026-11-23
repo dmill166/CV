@@ -226,3 +226,7 @@ With over 10 years of experience across the data lifecycle and a completed MBA i
 [Download PDF](DHollmann_Resume.pdf)
 
 ---
+
+---
+
+*How I use AI in my work: see [my profile](https://github.com/dmill166/dmill166#how-i-work-with-ai).*
