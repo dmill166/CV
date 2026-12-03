@@ -71,6 +71,11 @@ With over 10 years of experience across the data lifecycle and a completed MBA i
 
 ## 👨‍💻 Professional Experience
 
+### **Affiliate Faculty, Computer Sciences** @ [MSU Denver](https://www.msudenver.edu/computer-sciences/)
+*(Jan 2027 – Present)*
+* **CS 3810 — Principles of Database Systems:** Teaching the Spring 2027 section (Tue/Thu evenings).
+* **Course Build:** Designing the course end to end: units, labs and homework with automated checkers that grade relational algebra, schema design and SQL, plus public companion materials on [dakotalearns.com](https://dakotalearns.com).
+
 ### **Founder & Principal** @ [MHI Consulting LLC](https://www.mhiops.com/)
 *(Jan 2026 – Present)*
 
@@ -167,9 +172,9 @@ With over 10 years of experience across the data lifecycle and a completed MBA i
 
 ## 🎤 Public Speaking & Leadership
 
-**Computer Science & DSML Advisory Board Member** @ [MSU Denver](https://www.msudenver.edu/) *(May 2020 – Present)* * **Governance:** Currently serving as an Alumni Member for the **Computer Science** and **Data Science & Machine Learning (DSML)** Advisory Boards, guiding curriculum alignment with evolving industry standards, workforce readiness, and ABET accreditation requirements.
+**Computer Science & DSML Advisory Board Member** @ [MSU Denver](https://www.msudenver.edu/) *(Mar 2024 – Present)* * **Governance:** Currently serving as an Alumni Member for the **Computer Science** and **Data Science & Machine Learning (DSML)** Advisory Boards, guiding curriculum alignment with evolving industry standards, workforce readiness, and ABET accreditation requirements.
 * **Mentorship & Speaking:** Regularly invited guest speaker and mentor; recently presented *"Nodes, Edges, and Elevator Pitches: Networking Like a Computer Scientist"* to 40+ early-career technologists.
-* **Upcoming — Adjunct Teaching:** Invited by CS faculty to teach **Fundamentals of Database Systems** (anticipated Spring 2027); finalizing arrangements through the university.
+* **Teaching:** Affiliate Faculty teaching **CS 3810 (Principles of Database Systems)** starting Spring 2027 (see Professional Experience).
 
 <details markdown="1">
 <summary><strong><em>🔻 Click to view Full Speaking & Engagement Timeline</em></strong></summary>
