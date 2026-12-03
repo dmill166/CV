@@ -72,7 +72,7 @@ With over 10 years of experience across the data lifecycle and a completed MBA i
 ## 👨‍💻 Professional Experience
 
 ### **Founder & Principal** @ [MHI Consulting LLC](https://www.mhiops.com/)
-*(Jan 2026 – Present)* · Boutique technical-recruiting advisory.
+*(Jan 2026 – Present)*
 
 ### **Staff Data Engineer** @ [Spectrum](https://www.spectrum.com/)
 *(Jul 2026 – Present)*
